@@ -42,7 +42,7 @@ export default function Hero() {
     if (!video) return;
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) video.play().catch(() => {});
+        if (entry.isIntersecting) video.play().catch(() => { });
         else video.pause();
       },
       { rootMargin: "200px" }
@@ -92,8 +92,8 @@ export default function Hero() {
             </p>
           </div>
           <div className="font-inter font-normal leading-[0] relative shrink-0 text-[#202020] text-[16px] sm:text-[18px] text-center tracking-[-0.05em] w-full max-w-[544px]">
-            <p className="leading-[normal] mb-0">Understands buyer intent, detects opportunities, engages.</p>
-            <p className="leading-[normal]">and your sales pipeline keeps moving.</p>
+            <p className="leading-[normal] mb-0">Understands buyer intent, detects opportunities, and engages leads, </p>
+            <p className="leading-[normal]">keeping your sales pipeline moving.</p>
           </div>
         </motion.div>
 

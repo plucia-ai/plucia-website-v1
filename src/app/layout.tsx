@@ -34,8 +34,7 @@ const caveat = Caveat({ subsets: ["latin"], variable: "--font-hand" });
 
 export const metadata: Metadata = {
   title: "Plucia — AI Company Brain In One Inbox",
-  description:
-    "Understands buyer intent, detects opportunities, engages. And your sales pipeline keeps moving.",
+  description: "Understands buyer intent, detects opportunities, and engages leads, keeping your sales pipeline moving.",
 };
 
 export default function RootLayout({
